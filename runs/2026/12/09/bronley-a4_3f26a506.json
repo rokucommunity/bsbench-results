@@ -9,7 +9,7 @@
     "harness": {
         "commit": "4d4db8eb296258e85683d2199b02102f62d68978",
         "dirty": false,
-        "measurementVersion": 1,
+        "measurementHash": "b4db7d9155d8",
         "attempts": 9,
         "bsbenchVersion": "1.0.0",
         "brighterscriptVersion": "1.0.0-alpha.44-merge-master-into-v1-dbfd744.20250403143759",
