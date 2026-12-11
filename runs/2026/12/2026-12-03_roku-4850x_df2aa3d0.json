@@ -1,0 +1,658 @@
+{
+    "kind": "bsbench-run",
+    "schemaVersion": 1,
+    "runId": "df2aa3d0-d381-4151-83e9-48342a5b44ae",
+    "status": "partial",
+    "startedAt": "2026-12-03T19:03:50.960Z",
+    "finishedAt": "2026-12-03T19:29:13.765Z",
+    "trigger": "manual",
+    "harness": {
+        "commit": "b585beab3c015460e18c5b1160fc7b30af38ad25",
+        "dirty": true,
+        "measurementVersion": 1,
+        "bsbenchVersion": "1.0.0",
+        "brighterscriptVersion": "1.0.0-alpha.44-merge-master-into-v1-dbfd744.20250403143759",
+        "nodeVersion": "v22.23.5",
+        "options": {}
+    },
+    "device": {
+        "key": "roku-4850x",
+        "modelNumber": "4850X",
+        "modelName": "Ultra",
+        "friendlyModelName": "Ultra",
+        "isTv": false,
+        "isStick": false,
+        "uiResolution": "1080p",
+        "fingerprint": "397393af25"
+    },
+    "firmware": {
+        "version": "16.1.4",
+        "build": "1210",
+        "buildNumber": "G6H.14E01210A"
+    },
+    "runtimes": {
+        "brightscript": {
+            "debuggerVersion": "3.5.0"
+        },
+        "hermes": {
+            "bytecodeVersion": "96"
+        }
+    },
+    "catalogHash": "700ea2a30d796d07",
+    "benchmarks": [
+        {
+            "suite": "aa-function-assignment",
+            "name": "AAFunctionAssignment",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "named",
+                    "name": "named",
+                    "codeHash": "8e74f7359c03"
+                },
+                {
+                    "key": "anon",
+                    "name": "anon",
+                    "codeHash": "624da849b32a"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        },
+        {
+            "suite": "add-vs-increment",
+            "name": "AddVsIncrement",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "add",
+                    "name": "add",
+                    "codeHash": "6b4e4d82bcca"
+                },
+                {
+                    "key": "increment",
+                    "name": "increment",
+                    "codeHash": "f23bb7852f65"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        },
+        {
+            "suite": "anon-vs-named",
+            "name": "AnonVsNamed",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "call-anon-func",
+                    "name": "call anon func",
+                    "codeHash": "85b5d2dbc952"
+                },
+                {
+                    "key": "call-var-pointing-to-named-func",
+                    "name": "call var pointing to named func",
+                    "codeHash": "0440e605639b"
+                },
+                {
+                    "key": "call-named-func",
+                    "name": "call named func",
+                    "codeHash": "d8abdd209666"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        },
+        {
+            "suite": "append-vs-define-funcs",
+            "name": "AppendVsDefineFuncs",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "assign-each-func-directly",
+                    "name": "assign each func directly",
+                    "codeHash": "6b2d0efa4a19"
+                },
+                {
+                    "key": "assign-each-func-in-literal",
+                    "name": "assign each func in literal",
+                    "codeHash": "6ce9e3cbf6f5"
+                },
+                {
+                    "key": "object-assign",
+                    "name": "object assign",
+                    "codeHash": "737436ee1743"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        },
+        {
+            "suite": "array-add-vs-increment",
+            "name": "ArrayAddVsIncrement",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "add-individual",
+                    "name": "add individual",
+                    "codeHash": "cffa11578f21"
+                },
+                {
+                    "key": "increment",
+                    "name": "increment",
+                    "codeHash": "82ba90b736d6"
+                },
+                {
+                    "key": "assign-array",
+                    "name": "assign array",
+                    "codeHash": "a8debfe234bf"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        },
+        {
+            "suite": "baseline",
+            "name": "Baseline",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "does-literally-nothing",
+                    "name": "does literally nothing",
+                    "codeHash": "81beea927cb0"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        },
+        {
+            "suite": "binary-if",
+            "name": "BinaryIf",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "flat-i-0",
+                    "name": "flat i=0",
+                    "codeHash": "0f022e032132"
+                },
+                {
+                    "key": "flat-i-4",
+                    "name": "flat i=4",
+                    "codeHash": "88b8d1b3beaf"
+                },
+                {
+                    "key": "flat-i-8",
+                    "name": "flat i=8",
+                    "codeHash": "12c942a316dd"
+                },
+                {
+                    "key": "nested-i-0",
+                    "name": "nested i=0",
+                    "codeHash": "c00a6a1bdae3"
+                },
+                {
+                    "key": "nested-i-4",
+                    "name": "nested i=4",
+                    "codeHash": "db03068065f0"
+                },
+                {
+                    "key": "nested-i-8",
+                    "name": "nested i=8",
+                    "codeHash": "78dffd2f0f89"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        },
+        {
+            "suite": "bool-vs-node-not-invalid",
+            "name": "BoolVsNodeNotInvalid",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "node-bool",
+                    "name": "node->bool",
+                    "codeHash": "d418a3f7ab4b"
+                },
+                {
+                    "key": "node-node-present",
+                    "name": "node->node present",
+                    "codeHash": "57084ef0bb21"
+                },
+                {
+                    "key": "node-node-missing",
+                    "name": "node->node missing",
+                    "codeHash": "41e3c5706f86"
+                },
+                {
+                    "key": "aa-bool",
+                    "name": "aa->bool",
+                    "codeHash": "1c5c4f1af7d9"
+                },
+                {
+                    "key": "aa-node-present",
+                    "name": "aa->node present",
+                    "codeHash": "10a8c610f9ea"
+                },
+                {
+                    "key": "aa-node-missing",
+                    "name": "aa->node missing",
+                    "codeHash": "cae58b9cddcb"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        },
+        {
+            "suite": "build-url",
+            "name": "BuildUrl",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "append-queries-to-uri-encode",
+                    "name": "appendQueriesToUri + encode",
+                    "codeHash": "ed39bd304801"
+                },
+                {
+                    "key": "append-queries-to-uri-no-encode",
+                    "name": "appendQueriesToUri no encode",
+                    "codeHash": "1adc292d3a26"
+                },
+                {
+                    "key": "concat-hardcoded-props",
+                    "name": "concat hardcoded props",
+                    "codeHash": "4ab5d8b7954e"
+                },
+                {
+                    "key": "concat-hardcode-querystring",
+                    "name": "concat hardcode querystring",
+                    "codeHash": "a6999a910ef8"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        },
+        {
+            "suite": "c-int-vs-handwritten",
+            "name": "CIntVsHandwritten",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "native-cint",
+                    "name": "native cint",
+                    "codeHash": "d428fed5c80f"
+                },
+                {
+                    "key": "handwritten-cint",
+                    "name": "handwritten cint",
+                    "codeHash": "6ce77a82c570"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        },
+        {
+            "suite": "coalesce-eager-vs-lazy-skipped",
+            "name": "CoalesceEagerVsLazySkipped",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "variable-eager",
+                    "name": "variable: eager",
+                    "codeHash": "88b68e911901"
+                },
+                {
+                    "key": "variable-lazy",
+                    "name": "variable: lazy",
+                    "codeHash": "13c0c00442c5"
+                },
+                {
+                    "key": "string-literal-eager",
+                    "name": "string literal: eager",
+                    "codeHash": "4a3e022f1747"
+                },
+                {
+                    "key": "string-literal-lazy",
+                    "name": "string literal: lazy",
+                    "codeHash": "25d372d8fca0"
+                },
+                {
+                    "key": "array-literal-eager",
+                    "name": "array literal: eager",
+                    "codeHash": "2b5d6758e675"
+                },
+                {
+                    "key": "array-literal-lazy",
+                    "name": "array literal: lazy",
+                    "codeHash": "e266c76f3d46"
+                },
+                {
+                    "key": "aa-literal-eager",
+                    "name": "AA literal: eager",
+                    "codeHash": "a7dc946c0b8c"
+                },
+                {
+                    "key": "aa-literal-lazy",
+                    "name": "AA literal: lazy",
+                    "codeHash": "cc15b821d601"
+                },
+                {
+                    "key": "regex-literal-eager",
+                    "name": "regex literal: eager",
+                    "codeHash": "c29a9d20a5ec"
+                },
+                {
+                    "key": "regex-literal-lazy",
+                    "name": "regex literal: lazy",
+                    "codeHash": "5b2f54d30ed7"
+                },
+                {
+                    "key": "template-interpolation-eager",
+                    "name": "template interpolation: eager",
+                    "codeHash": "93f86473369d"
+                },
+                {
+                    "key": "template-interpolation-lazy",
+                    "name": "template interpolation: lazy",
+                    "codeHash": "b20436d2d891"
+                },
+                {
+                    "key": "indexed-get-eager",
+                    "name": "indexed get: eager",
+                    "codeHash": "748b3def0989"
+                },
+                {
+                    "key": "indexed-get-lazy",
+                    "name": "indexed get: lazy",
+                    "codeHash": "1bd8d79c23f3"
+                },
+                {
+                    "key": "dotted-get-eager",
+                    "name": "dotted get: eager",
+                    "codeHash": "16692ce68f68"
+                },
+                {
+                    "key": "dotted-get-lazy",
+                    "name": "dotted get: lazy",
+                    "codeHash": "8570b411a622"
+                },
+                {
+                    "key": "xml-attribute-get-eager",
+                    "name": "xml attribute get: eager",
+                    "codeHash": "e8cd69bf43a9"
+                },
+                {
+                    "key": "xml-attribute-get-lazy",
+                    "name": "xml attribute get: lazy",
+                    "codeHash": "d261aef8afe7"
+                },
+                {
+                    "key": "binary-eager",
+                    "name": "binary: eager",
+                    "codeHash": "7fc930c9fcf0"
+                },
+                {
+                    "key": "binary-lazy",
+                    "name": "binary: lazy",
+                    "codeHash": "70748528b9e7"
+                },
+                {
+                    "key": "unary-eager",
+                    "name": "unary: eager",
+                    "codeHash": "94f2e9cd078d"
+                },
+                {
+                    "key": "unary-lazy",
+                    "name": "unary: lazy",
+                    "codeHash": "9286217f56b0"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        },
+        {
+            "suite": "component-creation",
+            "name": "ComponentCreation",
+            "runtime": "brightscript",
+            "tests": [
+                {
+                    "key": "create-object-ro-sg-node-group-update",
+                    "name": "CreateObject(\"roSGNode\", \"Group\").update(...)",
+                    "codeHash": "61b841a0587c"
+                },
+                {
+                    "key": "create-object-ro-sg-node-brs-component",
+                    "name": "createObject(\"roSGNode\", \"BrsComponent\")",
+                    "codeHash": "99c453380ba8"
+                },
+                {
+                    "key": "create-object-ro-sg-node-xml-component",
+                    "name": "createObject(\"roSGNode\", \"XmlComponent\")",
+                    "codeHash": "6368251d62c2"
+                }
+            ],
+            "variants": [
+                {
+                    "key": "",
+                    "name": ""
+                }
+            ]
+        }
+    ],
+    "results": [
+        {"suite":"add-vs-increment","test":"add","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.14194229709577777,"samples":[[3522561,500845],[3522561,500186],[3522561,499753],[3522561,499570],[3522561,499648]]},
+        {"suite":"add-vs-increment","test":"increment","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.14252905064522645,"samples":[[3510163,501543],[3510163,500296],[3510163,500003],[3510163,499737],[3510163,499922]]},
+        {"suite":"add-vs-increment","test":"add","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.14214945464608095,"samples":[[3516157,498472],[3516157,499992],[3516157,499805],[3516157,500614],[3516157,500216]]},
+        {"suite":"add-vs-increment","test":"increment","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.14274401687000574,"samples":[[3498754,498287],[3498754,499857],[3498754,499623],[3498754,499547],[3498754,499817]]},
+        {"suite":"add-vs-increment","test":"add","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.14164071036508888,"samples":[[3528045,499524],[3528045,499596],[3528045,499587],[3528045,499859],[3528045,500008]]},
+        {"suite":"add-vs-increment","test":"increment","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.14222401573637922,"samples":[[3513896,499784],[3513896,499615],[3513896,499801],[3513896,499822],[3513896,499780]]},
+        {"suite":"aa-function-assignment","test":"named","variant":"","thread":"main","runtime":"brightscript","usPerOp":12.411565923584238,"samples":[[40363.4,494796],[40363.4,501015],[40363.4,501058],[40363.4,500785],[40363.4,507211]]},
+        {"suite":"aa-function-assignment","test":"anon","variant":"","thread":"main","runtime":"brightscript","usPerOp":12.348201968629567,"samples":[[40739,497929],[40739,500503],[40739,502329],[40739,511244],[40739,503262]]},
+        {"suite":"aa-function-assignment","test":"named","variant":"","thread":"render","runtime":"brightscript","usPerOp":12.421002539635573,"samples":[[40557,500343],[40557,507074],[40557,504343],[40557,503552],[40557,503481]]},
+        {"suite":"aa-function-assignment","test":"anon","variant":"","thread":"render","runtime":"brightscript","usPerOp":12.470271998426048,"samples":[[40662,501471],[40662,508063],[40662,508710],[40662,507827],[40662,509260]]},
+        {"suite":"aa-function-assignment","test":"named","variant":"","thread":"task","runtime":"brightscript","usPerOp":12.481598322809294,"samples":[[40067,500418],[40067,499770],[40067,495062],[40067,503472],[40067,501779]]},
+        {"suite":"aa-function-assignment","test":"anon","variant":"","thread":"task","runtime":"brightscript","usPerOp":12.431614363612578,"samples":[[40510.7,507180],[40510.7,501126],[40510.7,507938],[40510.7,500843],[40510.7,500980]]},
+        {"suite":"append-vs-define-funcs","test":"assign-each-func-directly","variant":"","thread":"main","runtime":"brightscript","usPerOp":18.03315186246418,"samples":[[27920,504813],[27920,497836],[27920,499795],[27920,508207],[27920,506777]]},
+        {"suite":"append-vs-define-funcs","test":"assign-each-func-in-literal","variant":"","thread":"main","runtime":"brightscript","usPerOp":15.901405391593205,"samples":[[31308,497064],[31308,496927],[31308,497748],[31308,498515],[31308,498952]]},
+        {"suite":"append-vs-define-funcs","test":"object-assign","variant":"","thread":"main","runtime":"brightscript","usPerOp":14.2946750668853,"samples":[[34761,494999],[34761,496097],[34761,494492],[34761,505733],[34761,493165]]},
+        {"suite":"append-vs-define-funcs","test":"assign-each-func-directly","variant":"","thread":"render","runtime":"brightscript","usPerOp":18.043627468613977,"samples":[[27799,500908],[27799,498394],[27799,503360],[27799,504853],[27799,500459]]},
+        {"suite":"append-vs-define-funcs","test":"assign-each-func-in-literal","variant":"","thread":"render","runtime":"brightscript","usPerOp":16.085992167939914,"samples":[[31154,495015],[31154,502626],[31154,499359],[31154,505054],[31154,503661]]},
+        {"suite":"append-vs-define-funcs","test":"object-assign","variant":"","thread":"render","runtime":"brightscript","usPerOp":14.309651275612122,"samples":[[35042,499718],[35042,499789],[35042,500797],[35042,501378],[35042,505512]]},
+        {"suite":"append-vs-define-funcs","test":"assign-each-func-directly","variant":"","thread":"task","runtime":"brightscript","usPerOp":18.1560343253606,"samples":[[27385,499299],[27385,490111],[27385,499041],[27385,504326],[27385,493238]]},
+        {"suite":"append-vs-define-funcs","test":"assign-each-func-in-literal","variant":"","thread":"task","runtime":"brightscript","usPerOp":16.11535215839013,"samples":[[30810,497503],[30810,500771],[30810,493506],[30810,501970],[30810,488820]]},
+        {"suite":"append-vs-define-funcs","test":"object-assign","variant":"","thread":"task","runtime":"brightscript","usPerOp":14.610161211529066,"samples":[[34799,509163],[34799,506652],[34799,509551],[34799,515572],[34799,501157]]},
+        {"suite":"anon-vs-named","test":"call-anon-func","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.29104603550719155,"samples":[[1705401,495379],[1705401,496291],[1705401,496565],[1705401,496616],[1705401,496900]]},
+        {"suite":"anon-vs-named","test":"call-var-pointing-to-named-func","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.28685140017027544,"samples":[[1738360,496556],[1738360,498984],[1738360,500541],[1738360,499378],[1738360,497796]]},
+        {"suite":"anon-vs-named","test":"call-named-func","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.28977098383268013,"samples":[[1717477,496966],[1717477,497624],[1717477,497832],[1717477,497993],[1717477,497960]]},
+        {"suite":"anon-vs-named","test":"call-anon-func","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.303036123476964,"samples":[[1653523,499916],[1653523,501819],[1653523,500969],[1653523,501712],[1653523,500970]]},
+        {"suite":"anon-vs-named","test":"call-var-pointing-to-named-func","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5742746253811504,"samples":[[872687,501100],[872687,500928],[872687,501853],[872687,500780],[872687,501149]]},
+        {"suite":"anon-vs-named","test":"call-named-func","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5773353120714925,"samples":[[868567,501123],[868567,501722],[868567,501942],[868567,501232],[868567,501253]]},
+        {"suite":"anon-vs-named","test":"call-anon-func","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.3024417372465125,"samples":[[1654273,501139],[1654273,500107],[1654273,499832],[1654273,500285],[1654273,500243]]},
+        {"suite":"anon-vs-named","test":"call-var-pointing-to-named-func","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.5688492728828057,"samples":[[876750,499722],[876750,498379],[876750,498763],[876750,498405],[876750,498424]]},
+        {"suite":"anon-vs-named","test":"call-named-func","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.5701415542780709,"samples":[[876201,500589],[876201,499414],[876201,498890],[876201,499582],[876201,499318]]},
+        {"suite":"build-url","test":"append-queries-to-uri-encode","variant":"","thread":"main","runtime":"brightscript","usPerOp":107.58067444876784,"samples":[[4626,495362],[4626,496962],[4626,499979],[4626,496925],[4626,499113]]},
+        {"suite":"build-url","test":"append-queries-to-uri-no-encode","variant":"","thread":"main","runtime":"brightscript","usPerOp":72.49538102870466,"samples":[[6863,494122],[6863,496966],[6863,499104],[6863,498568],[6863,498919]]},
+        {"suite":"build-url","test":"concat-hardcoded-props","variant":"","thread":"main","runtime":"brightscript","usPerOp":23.943611504007546,"samples":[[21210,498920],[21210,504705],[21210,515394],[21210,504792],[21210,515409]]},
+        {"suite":"build-url","test":"concat-hardcode-querystring","variant":"","thread":"main","runtime":"brightscript","usPerOp":1.376478385703169,"samples":[[372670,500949],[372670,499560],[372670,510390],[372670,546703],[372670,507259]]},
+        {"suite":"build-url","test":"append-queries-to-uri-encode","variant":"","thread":"render","runtime":"brightscript","usPerOp":108.29268292682927,"samples":[[4633,497448],[4633,504243],[4633,501210],[4633,503605],[4633,502094]]},
+        {"suite":"build-url","test":"append-queries-to-uri-no-encode","variant":"","thread":"render","runtime":"brightscript","usPerOp":73.25445300014528,"samples":[[6883,499334],[6883,504370],[6883,507474],[6883,504923],[6883,504951]]},
+        {"suite":"build-url","test":"concat-hardcoded-props","variant":"","thread":"render","runtime":"brightscript","usPerOp":24.0486584033813,"samples":[[21057,497836],[21057,506663],[21057,509848],[21057,510195],[21057,507421]]},
+        {"suite":"build-url","test":"concat-hardcode-querystring","variant":"","thread":"render","runtime":"brightscript","usPerOp":1.4337687669937345,"samples":[[372196,501525],[372196,540314],[372196,541116],[372196,541679],[372196,543581]]},
+        {"suite":"build-url","test":"append-queries-to-uri-encode","variant":"","thread":"task","runtime":"brightscript","usPerOp":108.32124105011933,"samples":[[4609,497842],[4609,501930],[4609,497577],[4609,498916],[4609,499998]]},
+        {"suite":"build-url","test":"append-queries-to-uri-no-encode","variant":"","thread":"task","runtime":"brightscript","usPerOp":72.84259259259258,"samples":[[6804,493013],[6804,496412],[6804,493994],[6804,498493],[6804,496193]]},
+        {"suite":"build-url","test":"concat-hardcoded-props","variant":"","thread":"task","runtime":"brightscript","usPerOp":24.567011109494008,"samples":[[20613,509605],[20613,505222],[20613,503143],[20613,507295],[20613,506734]]},
+        {"suite":"build-url","test":"concat-hardcode-querystring","variant":"","thread":"task","runtime":"brightscript","usPerOp":1.4290955095231477,"samples":[[359650,521829],[359650,537416],[359650,499793],[359650,532766],[359650,478067]]},
+        {"suite":"array-add-vs-increment","test":"add-individual","variant":"","thread":"main","runtime":"brightscript","usPerOp":3.688623808790193,"samples":[[136311,499371],[136311,506223],[136311,503793],[136311,503795],[136311,500818]]},
+        {"suite":"array-add-vs-increment","test":"increment","variant":"","thread":"main","runtime":"brightscript","usPerOp":3.6946364195902577,"samples":[[136476,499865],[136476,507925],[136476,499419],[136476,513364],[136476,500573]]},
+        {"suite":"array-add-vs-increment","test":"assign-array","variant":"","thread":"main","runtime":"brightscript","usPerOp":4.559327847616267,"samples":[[109618,498238],[109618,499137],[109618,498400],[109618,505598],[109618,497549]]},
+        {"suite":"array-add-vs-increment","test":"add-individual","variant":"","thread":"render","runtime":"brightscript","usPerOp":3.721614341855433,"samples":[[135882,499952],[135882,514430],[135882,501305],[135882,499798],[135882,513017]]},
+        {"suite":"array-add-vs-increment","test":"increment","variant":"","thread":"render","runtime":"brightscript","usPerOp":3.7163418687767495,"samples":[[135982,501160],[135982,501952],[135982,501214],[135982,522018],[135982,500434]]},
+        {"suite":"array-add-vs-increment","test":"assign-array","variant":"","thread":"render","runtime":"brightscript","usPerOp":4.585341658185952,"samples":[[109071,500534],[109071,501682],[109071,498652],[109071,502753],[109071,497018]]},
+        {"suite":"array-add-vs-increment","test":"add-individual","variant":"","thread":"task","runtime":"brightscript","usPerOp":3.787487336914812,"samples":[[130300,505754],[130300,497531],[130300,486387],[130300,488111],[130300,489765]]},
+        {"suite":"array-add-vs-increment","test":"increment","variant":"","thread":"task","runtime":"brightscript","usPerOp":3.8135995868479946,"samples":[[133607,522011],[133607,519344],[133607,500270],[133607,509677],[133607,496316]]},
+        {"suite":"array-add-vs-increment","test":"assign-array","variant":"","thread":"task","runtime":"brightscript","usPerOp":4.70744388826094,"samples":[[105281,513189],[105281,481669],[105281,503560],[105281,490098],[105281,489506]]},
+        {"suite":"c-int-vs-handwritten","test":"native-cint","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.18569425693989608,"samples":[[2693268,500076],[2693268,499869],[2693268,499887],[2693268,500594],[2693268,500196]]},
+        {"suite":"c-int-vs-handwritten","test":"handwritten-cint","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.9553388993900805,"samples":[[522692,497514],[522692,500716],[522692,499382],[522692,499583],[522692,499545]]},
+        {"suite":"c-int-vs-handwritten","test":"native-cint","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.18583524439633003,"samples":[[2692655,500446],[2692655,500175],[2692655,500440],[2692655,500249],[2692655,500641]]},
+        {"suite":"c-int-vs-handwritten","test":"handwritten-cint","variant":"","thread":"render","runtime":"brightscript","usPerOp":1.2249897606927622,"samples":[[410184,502736],[410184,502417],[410184,502840],[410184,502377],[410184,501986]]},
+        {"suite":"c-int-vs-handwritten","test":"native-cint","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.1857462831264751,"samples":[[2692182,500539],[2692182,500022],[2692182,499939],[2692182,499870],[2692182,499944]]},
+        {"suite":"c-int-vs-handwritten","test":"handwritten-cint","variant":"","thread":"task","runtime":"brightscript","usPerOp":1.2286859896255868,"samples":[[406770,500504],[406770,500362],[406770,499116],[406770,499531],[406770,499450]]},
+        {"suite":"bool-vs-node-not-invalid","test":"node-bool","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.7791046637422798,"samples":[[641502,499861],[641502,499670],[641502,499876],[641502,499698],[641502,499881]]},
+        {"suite":"bool-vs-node-not-invalid","test":"node-node-present","variant":"","thread":"main","runtime":"brightscript","usPerOp":4.133631474385084,"samples":[[120301,497777],[120301,496616],[120301,497376],[120301,497223],[120301,497408]]},
+        {"suite":"bool-vs-node-not-invalid","test":"node-node-missing","variant":"","thread":"main","runtime":"brightscript","usPerOp":1.4161130489931824,"samples":[[353192,501554],[353192,497680],[353192,501160],[353192,497978],[353192,502427]]},
+        {"suite":"bool-vs-node-not-invalid","test":"aa-bool","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.2936292698785664,"samples":[[1704059,500669],[1704059,500317],[1704059,499811],[1704059,500742],[1704059,500269]]},
+        {"suite":"bool-vs-node-not-invalid","test":"aa-node-present","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.37733678245687396,"samples":[[1324781,499832],[1324781,499712],[1324781,499959],[1324781,500114],[1324781,499826]]},
+        {"suite":"bool-vs-node-not-invalid","test":"aa-node-missing","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.32846231630924394,"samples":[[1522940,500444],[1522940,500032],[1522940,500764],[1522940,500038],[1522940,499864]]},
+        {"suite":"bool-vs-node-not-invalid","test":"node-bool","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.7808524522599258,"samples":[[640552,500073],[640552,500688],[640552,500652],[640552,499839],[640552,499631]]},
+        {"suite":"bool-vs-node-not-invalid","test":"node-node-present","variant":"","thread":"render","runtime":"brightscript","usPerOp":3.238510360517573,"samples":[[154722,500386],[154722,501949],[154722,500335],[154722,500788],[154722,501886]]},
+        {"suite":"bool-vs-node-not-invalid","test":"node-node-missing","variant":"","thread":"render","runtime":"brightscript","usPerOp":1.4250888396839103,"samples":[[350913,499831],[350913,499409],[350913,499804],[350913,499728],[350913,501639]]},
+        {"suite":"bool-vs-node-not-invalid","test":"aa-bool","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.29438499494329307,"samples":[[1698734,500471],[1698734,500184],[1698734,499564],[1698734,500287],[1698734,499903]]},
+        {"suite":"bool-vs-node-not-invalid","test":"aa-node-present","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.38208518104079464,"samples":[[1302966,499731],[1302966,499693],[1302966,499805],[1302966,499664],[1302966,490327]]},
+        {"suite":"bool-vs-node-not-invalid","test":"aa-node-missing","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.33531464682937046,"samples":[[1489988,499756],[1489988,499522],[1489988,499664],[1489988,499665],[1489988,499467]]},
+        {"suite":"bool-vs-node-not-invalid","test":"node-bool","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.6975689340732371,"samples":[[717751,500582],[717751,500283],[717751,500683],[717751,500520],[717751,501336]]},
+        {"suite":"bool-vs-node-not-invalid","test":"node-node-present","variant":"","thread":"task","runtime":"brightscript","usPerOp":3.706211925830406,"samples":[[134934,499040],[134934,499830],[134934,500566],[134934,501356],[134934,499678]]},
+        {"suite":"bool-vs-node-not-invalid","test":"node-node-missing","variant":"","thread":"task","runtime":"brightscript","usPerOp":1.331843748084952,"samples":[[375317,499868],[375317,497845],[375317,499756],[375317,501692],[375317,500157]]},
+        {"suite":"bool-vs-node-not-invalid","test":"aa-bool","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.29330801021242936,"samples":[[1699106,498885],[1699106,499696],[1699106,493402],[1699106,499967],[1699106,499857]]},
+        {"suite":"bool-vs-node-not-invalid","test":"aa-node-present","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.379002575947493,"samples":[[1303598,499935],[1303598,489925],[1303598,490757],[1303598,499943],[1303598,489775]]},
+        {"suite":"bool-vs-node-not-invalid","test":"aa-node-missing","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.3320710514261865,"samples":[[1523854,511686],[1523854,511797],[1523854,499181],[1523854,511087],[1523854,496388]]},
+        {"suite":"baseline","test":"does-literally-nothing","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.043867478526499325,"samples":[[11394742,500182],[11394742,499817],[11394742,499758],[11394742,499617],[11394742,499919]]},
+        {"suite":"baseline","test":"does-literally-nothing","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.04384777198752168,"samples":[[11397692,499876],[11397692,499783],[11397692,499547],[11397692,499919],[11397692,499692]]},
+        {"suite":"baseline","test":"does-literally-nothing","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.044882760393951074,"samples":[[11138642,500086],[11138642,499775],[11138642,499976],[11138642,500194],[11138642,499634]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"variable-eager","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.48017086191977254,"samples":[[1035456,497270],[1035456,497181],[1035456,498335],[1035456,496441],[1035456,496752]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"variable-lazy","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5314497070723314,"samples":[[938969,499704],[938969,498413],[938969,499162],[938969,498546],[938969,499249]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"string-literal-eager","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.4734681692236524,"samples":[[1048435,496821],[1048435,494211],[1048435,496864],[1048435,496943],[1048435,497164]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"string-literal-lazy","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5022247307655481,"samples":[[992165,497970],[992165,498548],[992165,498292],[992165,498483],[992165,498156]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"array-literal-eager","variant":"","thread":"main","runtime":"brightscript","usPerOp":1.8063944009225754,"samples":[[276617,499204],[276617,500371],[276617,499631],[276617,499258],[276617,499933]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"array-literal-lazy","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5030526315789474,"samples":[[991800,499111],[991800,498908],[991800,499053],[991800,498710],[991800,498856]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"aa-literal-eager","variant":"","thread":"main","runtime":"brightscript","usPerOp":2.7417076392657274,"samples":[[182439,499813],[182439,500395],[182439,500393],[182439,500719],[182439,499652]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"aa-literal-lazy","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5022691331171678,"samples":[[992141,498305],[992141,498275],[992141,498106],[992141,498388],[992141,498535]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"regex-literal-eager","variant":"","thread":"main","runtime":"brightscript","usPerOp":5.458048572459569,"samples":[[91451,498380],[91451,498531],[91451,496470],[91451,500651],[91451,501688]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"regex-literal-lazy","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5019167286649546,"samples":[[993307,498662],[993307,498222],[993307,498698],[993307,498256],[993307,498949]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"template-interpolation-eager","variant":"","thread":"main","runtime":"brightscript","usPerOp":5.096559661058377,"samples":[[98188,499769],[98188,501295],[98188,500472],[98188,499705],[98188,500864]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"template-interpolation-lazy","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5231978923096738,"samples":[[954979,500317],[954979,498602],[954979,500336],[954979,499848],[954979,499112]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"indexed-get-eager","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.7524800985337669,"samples":[[662514,498398],[662514,498668],[662514,498131],[662514,498842],[662514,498604]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"indexed-get-lazy","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5729129783153721,"samples":[[868726,498404],[868726,497084],[868726,498194],[868726,497429],[868726,497411]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"dotted-get-eager","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.6674924521389396,"samples":[[747894,499551],[747894,498471],[747894,499874],[747894,499289],[747894,498883]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"dotted-get-lazy","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5728064733276834,"samples":[[872009,498340],[872009,500385],[872009,499351],[872009,500119],[872009,499267]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"xml-attribute-get-eager","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.7877443726824851,"samples":[[631873,498193],[631873,498585],[631873,496150],[631873,498042],[631873,497802]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"xml-attribute-get-lazy","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5672406206116288,"samples":[[879455,499764],[879455,498603],[879455,498732],[879455,498672],[879455,498542]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"binary-eager","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5493207107499044,"samples":[[904622,497708],[904622,497927],[904622,495083],[904622,496796],[904622,497124]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"binary-lazy","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5309331355222394,"samples":[[939617,500664],[939617,498255],[939617,498327],[939617,498686],[939617,498437]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"unary-eager","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5097520010335853,"samples":[[975246,497388],[975246,496757],[975246,496083],[975246,497562],[975246,497878]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"unary-lazy","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.5305494402597969,"samples":[[939811,498924],[939811,498430],[939811,498370],[939811,498479],[939811,498878]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"variable-eager","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.7566245707826076,"samples":[[659922,499354],[659922,499273],[659922,499565],[659922,499190],[659922,499184]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"variable-lazy","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5565268726058814,"samples":[[897773,499262],[897773,499946],[897773,500248],[897773,499823],[897773,498895]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"string-literal-eager","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.8315380307343574,"samples":[[601737,500236],[601737,500865],[601737,500058],[601737,500103],[601737,500574]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"string-literal-lazy","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5295184012462221,"samples":[[944936,500265],[944936,500257],[944936,500093],[944936,500967],[944936,500223]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"array-literal-eager","variant":"","thread":"render","runtime":"brightscript","usPerOp":2.202659840215051,"samples":[[226179,498971],[226179,497960],[226179,497901],[226179,497321],[226179,498824]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"array-literal-lazy","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5296833083097626,"samples":[[946441,500472],[946441,501707],[946441,501174],[946441,501589],[946441,501628]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"aa-literal-eager","variant":"","thread":"render","runtime":"brightscript","usPerOp":3.108479639074633,"samples":[[161363,502359],[161363,500440],[161363,501878],[161363,502471],[161363,500820]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"aa-literal-lazy","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5291851127817958,"samples":[[945321,499591],[945321,500094],[945321,500118],[945321,500371],[945321,501075]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"regex-literal-eager","variant":"","thread":"render","runtime":"brightscript","usPerOp":5.335758014543829,"samples":[[93923,501124],[93923,500989],[93923,501533],[93923,500769],[93923,501337]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"regex-literal-lazy","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5293861143141257,"samples":[[945290,500299],[945290,500872],[945290,500684],[945290,500148],[945290,500114]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"template-interpolation-eager","variant":"","thread":"render","runtime":"brightscript","usPerOp":5.945575920272726,"samples":[[84187,500954],[84187,501139],[84187,500036],[84187,500783],[84187,499789]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"template-interpolation-lazy","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5461896351463634,"samples":[[919492,500328],[919492,502953],[919492,503029],[919492,502691],[919492,502084]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"indexed-get-eager","variant":"","thread":"render","runtime":"brightscript","usPerOp":1.102411701118489,"samples":[[453290,499795],[453290,499804],[453290,499806],[453290,499475],[453290,499681]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"indexed-get-lazy","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5889525789759705,"samples":[[846460,498774],[846460,498873],[846460,498652],[846460,498240],[846460,498085]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"dotted-get-eager","variant":"","thread":"render","runtime":"brightscript","usPerOp":1.0333651234331653,"samples":[[483379,499333],[483379,499320],[483379,499526],[483379,499158],[483379,500198]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"dotted-get-lazy","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5896510053056983,"samples":[[849841,499287],[849841,501438],[849841,501516],[849841,501954],[849841,501353]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"xml-attribute-get-eager","variant":"","thread":"render","runtime":"brightscript","usPerOp":1.1559648570582137,"samples":[[432064,498797],[432064,498831],[432064,499797],[432064,500192],[432064,499637]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"xml-attribute-get-lazy","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5843589677606508,"samples":[[854918,499894],[854918,499169],[854918,499340],[854918,499427],[854918,500065]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"binary-eager","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.9130032203179426,"samples":[[547772,500648],[547772,500005],[547772,500032],[547772,499918],[547772,499985]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"binary-lazy","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5571371238644703,"samples":[[902002,503088],[902002,503120],[902002,502665],[902002,503000],[902002,500821]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"unary-eager","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.8643354272160932,"samples":[[578033,500115],[578033,498776],[578033,499647],[578033,499699],[578033,499835]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"unary-lazy","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.5540354968548147,"samples":[[899629,498638],[899629,499303],[899629,498010],[899629,499507],[899629,496674]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"variable-eager","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.7620070777021872,"samples":[[655580,499612],[655580,499512],[655580,499224],[655580,499781],[655580,499654]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"variable-lazy","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.5577559924013479,"samples":[[898054,500925],[898054,500737],[898054,501587],[898054,500592],[898054,500634]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"string-literal-eager","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.8376495852485158,"samples":[[596984,499750],[596984,500659],[596984,499795],[596984,499838],[596984,500275]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"string-literal-lazy","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.5281136007236361,"samples":[[946332,500290],[946332,499386],[946332,499185],[946332,500442],[946332,499551]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"array-literal-eager","variant":"","thread":"task","runtime":"brightscript","usPerOp":2.2266447843497668,"samples":[[228495,513544],[228495,499270],[228495,515649],[228495,499890],[228495,515533]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"array-literal-lazy","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.5295682737301235,"samples":[[944580,501240],[944580,500081],[944580,499391],[944580,499933],[944580,500453]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"aa-literal-eager","variant":"","thread":"task","runtime":"brightscript","usPerOp":3.079924279916857,"samples":[[161648,497430],[161648,497691],[161648,498740],[161648,498114],[161648,497343]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"aa-literal-lazy","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.5289142031821463,"samples":[[944394,499587],[944394,499647],[944394,499939],[944394,499159],[944394,499185]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"regex-literal-eager","variant":"","thread":"task","runtime":"brightscript","usPerOp":5.984999820829202,"samples":[[83719,500785],[83719,500862],[83719,501324],[83719,502536],[83719,499784]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"regex-literal-lazy","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.528621165869436,"samples":[[946401,500662],[946401,499979],[946401,500086],[946401,500469],[946401,500242]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"template-interpolation-eager","variant":"","thread":"task","runtime":"brightscript","usPerOp":5.928045661235316,"samples":[[84448,500856],[84448,501603],[84448,500304],[84448,500354],[84448,499941]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"template-interpolation-lazy","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.5448081221144905,"samples":[[919465,501938],[919465,500628],[919465,500938],[919465,500489],[919465,500667]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"indexed-get-eager","variant":"","thread":"task","runtime":"brightscript","usPerOp":1.1024330980713812,"samples":[[453537,499975],[453537,500421],[453537,500350],[453537,499342],[453537,499883]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"indexed-get-lazy","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.5901997664761438,"samples":[[849592,501044],[849592,501634],[849592,501170],[849592,501565],[849592,501732]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"dotted-get-eager","variant":"","thread":"task","runtime":"brightscript","usPerOp":1.0337576019682866,"samples":[[483263,500281],[483263,498453],[483263,499519],[483263,499277],[483263,500354]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"dotted-get-lazy","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.5888018615136046,"samples":[[853499,502248],[853499,502941],[853499,502367],[853499,502846],[853499,502307]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"xml-attribute-get-eager","variant":"","thread":"task","runtime":"brightscript","usPerOp":1.1579055560313996,"samples":[[431981,500224],[431981,499838],[431981,501810],[431981,499670],[431981,499424]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"xml-attribute-get-lazy","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.5836378664919482,"samples":[[857761,499725],[857761,499839],[857761,501700],[857761,500928],[857761,500917]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"binary-eager","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.9140476469039751,"samples":[[547024,499617],[547024,500193],[547024,499853],[547024,500072],[547024,500295]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"binary-lazy","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.5599493581491812,"samples":[[894912,502017],[894912,502759],[894912,501841],[894912,499921],[894912,498989]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"unary-eager","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.87101243197051,"samples":[[574567,501000],[574567,500224],[574567,500536],[574567,500141],[574567,500374]]},
+        {"suite":"coalesce-eager-vs-lazy-skipped","test":"unary-lazy","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.557246601963372,"samples":[[897945,499636],[897945,499764],[897945,501011],[897945,501234],[897945,500239]]},
+        {"suite":"binary-if","test":"flat-i-0","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.4919482129846641,"samples":[[1012918,498047],[1012918,498248],[1012918,498158],[1012918,498225],[1012918,498838]]},
+        {"suite":"binary-if","test":"flat-i-4","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.9335188988780019,"samples":[[534582,498894],[534582,499153],[534582,498693],[534582,499253],[534582,499219]]},
+        {"suite":"binary-if","test":"flat-i-8","variant":"","thread":"main","runtime":"brightscript","usPerOp":1.36285046665118,"samples":[[365905,498715],[365905,498560],[365905,498548],[365905,499063],[365905,498483]]},
+        {"suite":"binary-if","test":"nested-i-0","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.7185826601736428,"samples":[[695105,499427],[695105,499254],[695105,500210],[695105,499401],[695105,499160]]},
+        {"suite":"binary-if","test":"nested-i-4","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.7216888603190755,"samples":[[693817,500900],[693817,500770],[693817,500547],[693817,500786],[693817,500597]]},
+        {"suite":"binary-if","test":"nested-i-8","variant":"","thread":"main","runtime":"brightscript","usPerOp":0.7167556036002971,"samples":[[697498,499829],[697498,500477],[697498,499478],[697498,499998],[697498,499896]]},
+        {"suite":"binary-if","test":"flat-i-0","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.767153191795963,"samples":[[652313,501480],[652313,499944],[652313,500370],[652313,500036],[652313,500290]]},
+        {"suite":"binary-if","test":"flat-i-4","variant":"","thread":"render","runtime":"brightscript","usPerOp":1.2155111473296278,"samples":[[411085,499363],[411085,500139],[411085,499276],[411085,499933],[411085,499681]]},
+        {"suite":"binary-if","test":"flat-i-8","variant":"","thread":"render","runtime":"brightscript","usPerOp":1.6458386126069056,"samples":[[303072,498120],[303072,498876],[303072,499114],[303072,498735],[303072,499193]]},
+        {"suite":"binary-if","test":"nested-i-0","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.9985318965568956,"samples":[[500101,499530],[500101,498666],[500101,499553],[500101,498811],[500101,500274]]},
+        {"suite":"binary-if","test":"nested-i-4","variant":"","thread":"render","runtime":"brightscript","usPerOp":1.0030305281140905,"samples":[[498131,499011],[498131,499771],[498131,499974],[498131,499444],[498131,500003]]},
+        {"suite":"binary-if","test":"nested-i-8","variant":"","thread":"render","runtime":"brightscript","usPerOp":0.9951404035572737,"samples":[[503869,500397],[503869,502851],[503869,500896],[503869,501436],[503869,501522]]},
+        {"suite":"binary-if","test":"flat-i-0","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.7681224853343162,"samples":[[651180,500463],[651180,499723],[651180,501095],[651180,500122],[651180,499527]]},
+        {"suite":"binary-if","test":"flat-i-4","variant":"","thread":"task","runtime":"brightscript","usPerOp":1.2175878186520808,"samples":[[410989,500383],[410989,500078],[410989,501335],[410989,500152],[410989,500128]]},
+        {"suite":"binary-if","test":"flat-i-8","variant":"","thread":"task","runtime":"brightscript","usPerOp":1.6475191524525343,"samples":[[303747,500617],[303747,501091],[303747,500229],[303747,500153],[303747,500055]]},
+        {"suite":"binary-if","test":"nested-i-0","variant":"","thread":"task","runtime":"brightscript","usPerOp":1.000368676152063,"samples":[[499083,500052],[499083,499786],[499083,499590],[499083,498755],[499083,498152]]},
+        {"suite":"binary-if","test":"nested-i-4","variant":"","thread":"task","runtime":"brightscript","usPerOp":1.0052942360328447,"samples":[[496880,501104],[496880,499819],[496880,498164],[496880,500098],[496880,498368]]},
+        {"suite":"binary-if","test":"nested-i-8","variant":"","thread":"task","runtime":"brightscript","usPerOp":0.9968337352278842,"samples":[[501790,501202],[501790,500097],[501790,500290],[501790,500516],[501790,498901]]},
+        {"suite":"component-creation","test":"create-object-ro-sg-node-group-update","variant":"","thread":"main","runtime":"brightscript","usPerOp":566.7277840269966,"samples":[[889,504723],[889,502497],[889,504157],[889,500811],[889,506917]]},
+        {"suite":"component-creation","test":"create-object-ro-sg-node-brs-component","variant":"","thread":"main","runtime":"brightscript","usPerOp":559.38320268757,"samples":[[893,499705],[893,499830],[893,500676],[893,499485],[893,497950]]},
+        {"suite":"component-creation","test":"create-object-ro-sg-node-xml-component","variant":"","thread":"main","runtime":"brightscript","usPerOp":467.2692664809657,"samples":[[1077,501385],[1077,501661],[1077,507907],[1077,503358],[1077,501934]]},
+        {"suite":"component-creation","test":"create-object-ro-sg-node-group-update","variant":"","thread":"render","runtime":"brightscript","usPerOp":389.4848484848485,"samples":[[1287,500579],[1287,503252],[1287,501634],[1287,500778],[1287,500092]]},
+        {"suite":"component-creation","test":"create-object-ro-sg-node-brs-component","variant":"","thread":"render","runtime":"brightscript","usPerOp":455.6528233151183,"samples":[[1098,501977],[1098,501821],[1098,499626],[1098,498953],[1098,499157]]},
+        {"suite":"component-creation","test":"create-object-ro-sg-node-xml-component","variant":"","thread":"render","runtime":"brightscript","usPerOp":378.4220886551465,"samples":[[1331,504542],[1331,504274],[1331,503253],[1331,503107],[1331,503223]]}
+    ],
+    "errors": [
+        {"message":"run aborted: device stopped producing output"}
+    ]
+}
